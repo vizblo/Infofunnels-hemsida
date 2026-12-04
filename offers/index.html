@@ -114,6 +114,14 @@
     .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
     .tags li { font-size: 0.78rem; padding: 0.25rem 0.7rem; border-radius: 9999px; border: 1px solid var(--border2); color: #d4d4d8; }
 
+    /* what I teach */
+    .teach { margin-top: 5rem; }
+    .teach ul { list-style: none; max-width: 820px; margin: 0 auto; border-top: 1px solid var(--gold-line); }
+    .teach li { display: grid; grid-template-columns: 1fr; gap: 0.2rem; padding: 1.1rem 0.25rem; border-bottom: 1px solid var(--gold-line); }
+    @media (min-width: 640px) { .teach li { grid-template-columns: 220px 1fr; gap: 1.5rem; align-items: baseline; } }
+    .teach strong { font: 700 1.02rem var(--font-head); color: var(--primary); }
+    .teach li span { color: var(--muted); font-size: 0.93rem; }
+
     /* price */
     .price {
       text-align: center; margin-top: 3rem; padding: 3rem 1.5rem; border-radius: 1.75rem;
@@ -186,6 +194,7 @@
                 <li>Landing pages</li>
                 <li>Copy</li>
                 <li>Webinar slide decks</li>
+                <li>KPI tracker</li>
                 <li>And more</li>
               </ul>
             </div>
@@ -213,6 +222,23 @@
               <h3>Setter &amp; closer network</h3>
               <p>When it's time to build your sales team, our network helps you hire setters and closers.</p>
             </div>
+          </div>
+
+          <div class="teach">
+            <div class="block-head">
+              <span class="label">What I teach</span>
+              <h2>What you'll learn to build</h2>
+              <p>You do the building. I teach you how to do each part.</p>
+            </div>
+            <ul>
+              <li><strong>Offer</strong><span>How to design and sharpen your offer</span></li>
+              <li><strong>Landing pages</strong><span>Registration, registered, pre-call, replay, order bump and metrics pages, plus split testing</span></li>
+              <li><strong>Tech &amp; automations</strong><span>Automations, payment processor setup, your CRM and UTM tracking</span></li>
+              <li><strong>Copy &amp; webinar</strong><span>Page copy, pre-webinar, follow-up and pre-call emails, the webinar and its slide deck</span></li>
+              <li><strong>Sales</strong><span>Sales scripts and frameworks for your calls</span></li>
+              <li><strong>Tracking</strong><span>Tracking your KPIs and webinar data</span></li>
+              <li><strong>Ads</strong><span>Scripting, writing, editing and launching your ads</span></li>
+            </ul>
           </div>
 
           <div class="price">
