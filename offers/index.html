@@ -114,6 +114,15 @@
     .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
     .tags li { font-size: 0.78rem; padding: 0.25rem 0.7rem; border-radius: 9999px; border: 1px solid var(--border2); color: #d4d4d8; }
 
+    /* price */
+    .price {
+      text-align: center; margin-top: 3rem; padding: 3rem 1.5rem; border-radius: 1.75rem;
+      border: 1px solid rgba(196,168,82,0.3);
+      background: radial-gradient(ellipse at top, rgba(196,168,82,0.14), transparent 70%), var(--card);
+    }
+    .price strong { display: block; font: 800 clamp(3rem, 8vw, 4.5rem) var(--font-head); letter-spacing: -0.03em; line-height: 1.1; color: var(--primary); }
+    .price p { color: var(--muted); margin-top: 0.5rem; }
+
     /* ─── FOOTER ─── */
     footer { padding: 2.5rem 0; border-top: 1px solid var(--border); margin-top: 1rem; }
     footer .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.85rem; color: var(--muted); }
@@ -204,6 +213,12 @@
               <h3>Setter &amp; closer network</h3>
               <p>When it's time to build your sales team, our network helps you hire setters and closers.</p>
             </div>
+          </div>
+
+          <div class="price">
+            <span class="label">Investment</span>
+            <strong>$2,000</strong>
+            <p>Done With You, 3 months, everything above included.</p>
           </div>
         </div>
       </section>
